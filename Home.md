@@ -6,15 +6,17 @@ It differs from Kanban in the fact that it has pre-defined milestones (ie : dead
 
 About roles : 
 
-POs => {Brandi, CEO, PO, Me}
-Devs => {Brandi, CDS, Me}
-Testers => {POs, Devs, Testers}
+* POs => {Brandi, CEO, PO, Me}
+* Devs => {Brandi, CDS, Me}
+* Testers => {POs, Devs, Testers}
 
 Use Github (https://guides.github.com/features/issues/) for  :
+
 * Technical conversations about a task, implementation, decisions, diagrams. Commits refer to Issues/Tasks/Bugs and can directly close them.
 * Milestone fine grained advancement and pulse.
 
 Use Trello for :
+
 * Ideas brainstorming.
 * Functional conversations about a feature or a bug.
 * planning, 
@@ -23,6 +25,9 @@ Use Trello for :
 * testing.
 * sharing.
 
+Examples :
+* https://github.com/vrabeux/example
+* https://trello.com/b/r75Ubhf3
 
 ## From Ideas to Tasks :
 
