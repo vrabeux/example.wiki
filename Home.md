@@ -1,0 +1,102 @@
+# Tryout for a new ProjectManagmentAlike workflow
+
+This flow is inspired from Kanban methodology. It uses a mix of Github Issues () and Trello for managment of tasks, stories, epics, and bugs.
+
+It differs from Kanban in the fact that it has pre-defined milestones (ie : dead lines). 
+
+About roles : 
+
+POs => {Brandi, CEO, PO, Me}
+Devs => {Brandi, CDS, Me}
+Testers => {POs, Devs, Testers}
+
+Use Github (https://guides.github.com/features/issues/) for  :
+* Technical conversations about a task, implementation, decisions, diagrams. Commits refer to Issues/Tasks/Bugs and can directly close them.
+* Milestone fine grained advancement and pulse.
+
+Use Trello for :
+* Ideas brainstorming.
+* Functional conversations about a feature or a bug.
+* planning, 
+* management
+* bug report
+* testing.
+* sharing.
+
+
+## From Ideas to Tasks :
+
+* Step 1: Ideas. **[POs]**
+   - **POs create Ideas** in the Ideas column ( :+1: ). So what is an Idea ? Well it is just a Trello Card with very little description, and in a state that is not understandable by development team.. Here is an example :
+![](http://sd-22392.dedibox.fr/~zoolonly/Idea.png)
+   
+* Step 2: Tasks and Bugs | Backlog **[POs, Devs]**
+  - Moving a Card from Column Idea to Backlog, requires it to be in a state that is sufficient for the development team to estimate the amount of work. ie The **description is sufficient enough to understand the need**.
+  - When this condition is met, the Trello Card is changed :  
+    * A short but significant **title** is given to it.
+    * The **description** takes shape and is formated.
+    * A **label** is applied [enhancement, bug, ...]
+    * The **team member** responsible for estimations is given as assignee.
+  - The **Card is moved to Backlog**.
+  - Here is a task estimated, ready for development team :
+  ![](http://sd-22392.dedibox.fr/~zoolonly/Task.png) 
+
+
+## From the Backlog to a release.
+
+* Step 3 : The Milestone **[POs]**
+  - A Milestone is both a **Trello Card and a GitHub Milestone**. Both are defined by the same Date and Version number.
+  - A Trello Milestone should have 
+      * A **due date**
+      * A **name** 
+      * A **planning checklist** that lists all important dates (beta dates, RC dates, Testing dates, etc...).
+  - It is the PO role to create the MileStone's Trello Card such as the following : 
+  ![](http://sd-22392.dedibox.fr/~zoolonly/MileStone.png) 
+  - It is the role of Devs to create the equivalent GitHub Milestone  and provide the link to it in the Trello Milestone : 
+  ![](http://sd-22392.dedibox.fr/~zoolonly/GithubMilestone.png)
+
+* Step 4 : Planning the milestone **[POs]**
+  - The POs can **add any Task from backlog** (or new Trello Cards that are estimated) to the Todo column by order of priority.
+  - Every task moved to todo should have a **list of member** : developer(s), tester(s), PO(s).
+  - The **Milestone** in witch the task needs to be completed **is last** in the order.![](http://sd-22392.dedibox.fr/~zoolonly/Todo1.png)
+
+* Step 5 : Task description improvements **[Developers, POs]**
+  - The task is moved to In Progress Column.
+  - The POs adds a Trello checklist on how to test the task. If the task is technical, the Devs does this list.
+  - The developer creates :
+       * If task is big :
+          - A branch.
+          - A sub-task list (Trello Checklist) refering each to github issues (with right milestone).
+       * If task is small (1-2 commits MAX) :
+          - A link to a new Github issues (in description) (with right milestone).
+
+![](http://sd-22392.dedibox.fr/~zoolonly/RealTask.png)
+
+
+* Step 6 : **[Developers, Testers,  POs]**
+  - Lets just code.
+  - Tasks are taken in Order.
+  - At anytime, the PO can change the milestone / task order within the **Todo** column. For example by changing the scope of milestone : 
+
+![](http://sd-22392.dedibox.fr/~zoolonly/Todo2.png)
+  - When task is complete, it is moved to Done.
+  - ** Any commit should refer to the github task that it is link to if it exists. The last commit should close the issue ** See : https://github.com/blog/831-issues-2-0-the-next-generation
+
+   
+* Step 7 : Testing **[Testers, Devs]**
+  - Following the planning of the Milestone. Builds are made (experiment branches, sprints, alpha, beta) and sent to testing. 
+  - Each card is moved or copied to a Column representing the specific builds in whicth they are solved appear (for example : 1.2.3-beta.1).
+  - Testing is done first following cards tests checklists and then if necessary by following the iOS test campagne board.
+  - Bugs can be reported :
+     * within the **original card**. (Checklist)
+     * as a completely separated card (=> a new github issue will need to be created) 
+     * **Always falls into the same (original) milestone.**
+
+* Step 8 : Bug fixing **[Developers, Tester]**
+    - ...
+
+
+  
+
+
+    
