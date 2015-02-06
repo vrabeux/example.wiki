@@ -63,7 +63,9 @@ Examples :
 * Step 4 : Planning the milestone **[POs]**
   - The POs can **add any Task from backlog** (or new Trello Cards that are estimated) to the Todo column by order of priority.
   - Every task moved to todo should have a **list of member** : developer(s), tester(s), PO(s).
-  - The **Milestone** in witch the task needs to be completed **is last** in the order.![](http://sd-22392.dedibox.fr/~zoolonly/Todo1.png)
+  - The **Milestone** in witch the task needs to be completed **is last** in the order.
+
+<img src="http://sd-22392.dedibox.fr/~zoolonly/Todo1.png" width="200px" align="center" style="display: block; margin-left: auto; margin-right: auto"/>
 
 * Step 5 : Task description improvements **[Developers, POs]**
   - The task is moved to In Progress Column.
@@ -74,8 +76,7 @@ Examples :
           - A sub-task list (Trello Checklist) refering each to github issues (with right milestone).
        * If task is small (1-2 commits MAX) :
           - A link to a new Github issues (in description) (with right milestone).
-
-![](http://sd-22392.dedibox.fr/~zoolonly/RealTask.png)
+            ![](http://sd-22392.dedibox.fr/~zoolonly/RealTask.png)
 
 
 * Step 6 : **[Developers, Testers,  POs]**
@@ -83,14 +84,15 @@ Examples :
   - Tasks are taken in Order.
   - At anytime, the PO can change the milestone / task order within the **Todo** column. For example by changing the scope of milestone : 
 
-![](http://sd-22392.dedibox.fr/~zoolonly/Todo2.png)
+<img src="http://sd-22392.dedibox.fr/~zoolonly/Todo2.png" width="200px" align="center" style="display: block; margin-left: auto; margin-right: auto"/>
+
   - When task is complete, it is moved to Done.
   - ** Any commit should refer to the github task that it is link to if it exists. The last commit should close the issue ** See : https://github.com/blog/831-issues-2-0-the-next-generation
 
    
 * Step 7 : Testing **[Testers, Devs]**
   - Following the planning of the Milestone. Builds are made (experiment branches, sprints, alpha, beta) and sent to testing. 
-  - Each card is moved or copied to a Column representing the specific builds in whicth they are solved appear (for example : 1.2.3-beta.1).
+  - Each card is moved or copied to a Column representing the specific builds in which they are solved appear (for example : 1.2.3-beta.1).
   - Testing is done first following cards tests checklists and then if necessary by following the iOS test campagne board.
   - Bugs can be reported :
      * within the **original card**. (Checklist)
