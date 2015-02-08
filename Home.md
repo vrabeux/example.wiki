@@ -36,8 +36,8 @@ How to link the both :
 ie : Trello organizes and presents a high level representation of the tasks that need to be done.
 
 Examples :
-* https://github.com/vrabeux/example
 * https://trello.com/b/r75Ubhf3
+* https://github.com/vrabeux/example/issues
 
 ## From Ideas to Tasks :
 
