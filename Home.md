@@ -27,13 +27,15 @@ Use Github (https://guides.github.com/features/issues/) for  :
 
 How to link the both : 
 
-* 1 - Trello Card 
+* It is the developper responsibility to link tasks with Trello cards and manage them (Github is easy with commits).
+* There may be several github issues for on Trello Card 
 
-     - = Idea => no github issue
-     - = Task | Task => 1-* github issues (task) + 1-* Pull Request + 0-* github issues (bugs)
-     - = Milestone => 1 Gihub Milestone.
+Example of a Trello Card :
 
-ie : Trello organizes and presents a high level representation of the tasks that need to be done.
+* Card 34 :
+    * Sub-Task : #9, #10,Card 35, #11, 
+    * Bugs : #12, #13, #14, Card 36
+    * Pull Requests : #11, #15
 
 Examples :
 * https://trello.com/b/r75Ubhf3
