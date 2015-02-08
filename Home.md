@@ -1,8 +1,6 @@
-# Tryout for a new ProjectManagmentAlike workflow
+# Tryout for a new workflow
 
-This flow is inspired from Kanban methodology. It uses a mix of Github Issues () and Trello for managment of tasks, stories, epics, and bugs.
-
-It differs from Kanban in the fact that it has pre-defined milestones (ie : dead lines). 
+It uses a mix of Github Issues and Trello Cards for management of ideas, tasks, stories, epics, and bugs.
 
 About roles : 
 
@@ -10,20 +8,29 @@ About roles :
 * Devs => {Brandi, CDS, Me}
 * Testers => {POs, Devs, Testers}
 
-Use Github (https://guides.github.com/features/issues/) for  :
-
-* Technical conversations about a task, implementation, decisions, diagrams. Commits refer to Issues/Tasks/Bugs and can directly close them.
-* Milestone fine grained advancement and pulse.
 
 Use Trello for :
 
-* Ideas brainstorming.
-* Functional conversations about a feature or a bug.
-* planning, 
-* management
-* bug report
-* testing.
-* sharing.
+* ideas.
+* functional conversations about a feature or a bug.
+* high-Level Planning, 
+* management,
+* bug report,
+* testing,
+* sharing relevent UI design spec files / PDF etc,
+
+Use Github (https://guides.github.com/features/issues/) for  :
+
+* Technical conversations about a task, implementation, decisions, diagrams. 
+* Commits refer to Issues/Tasks/Bugs and can directly close them.
+* Milestone fine grained advancement and pulse.
+
+How to link the both : 
+* 1 - Trello Card 
+     = Idea => no github issue
+     = Task | Task => 1-* github issues (task) + 1-* Pull Request + 0-* github issues (bugs)
+     = Milestone => 1 Gihub Milestone.
+ie : Trello organizes and presents a high level representation of the tasks that need to be done.
 
 Examples :
 * https://github.com/vrabeux/example
